@@ -1,1 +1,15 @@
 /*  your css code here. If applicable */
+.container{
+	
+	background-color: lightgrey;
+	padding: 10px;
+}
+
+.testimonial{
+	padding: 5px;
+	border: 1px solid black;
+	margin : 10px;
+	display: flex;
+	justify-content: space-between;
+	background-color: white;
+}
